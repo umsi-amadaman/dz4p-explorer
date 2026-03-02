@@ -7,8 +7,10 @@ st.set_page_config(page_title="DZ4P Data Explorer", layout="wide")
 st.title("🔍 DZ4P Campaign Data Explorer")
 
 # --- API Keys from secrets ---
-SQ_API_KEY = st.secrets.get("SQUARESPACE_API_KEY", "")
-AN_API_KEY = st.secrets.get("ACTION_NETWORK_API_KEY", "")
+#SQ_API_KEY = st.secrets.get("SQUARESPACE_API_KEY", "")
+#AN_API_KEY = st.secrets.get("ACTION_NETWORK_API_KEY", "")
+SQ_API_KEY = "d486804a-023d-4485-b42b-bbefa2733c94"
+AN_API_KEY = "f8059765fd58edbde4cf3990a04c6999"
 
 if not SQ_API_KEY or not AN_API_KEY:
     st.error("Missing API keys. Add SQUARESPACE_API_KEY and ACTION_NETWORK_API_KEY to your Streamlit secrets.")
